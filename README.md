@@ -25,4 +25,5 @@ npm run dev
 ## Notes
 - Data are **mock** and hard-coded.
 - Baseline formula uses `0.7*Off + 0.3*(1 - DefAllowed)` (illustrative) and produces a rationale string.
-- This satisfies the **UI-only** PSPI requirement for Inception; no back-end or model is required at this stage.
+- This satisfies the **UI-only** PSPI requirement for Inception;
+- no back-end or model at this stage.
